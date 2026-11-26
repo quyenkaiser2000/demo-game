@@ -1,0 +1,132 @@
+# The one-shot's small check (check-run/1).
+# Written by one-shot-check.sh --record: the results are /prototype's reading of
+# evidence/self-check.tsv; never edited by hand.
+kind: check-run/1
+engine: web
+browser: "HeadlessChrome/158.0.0.0"
+time: "2026-11-26 15:30:39"
+checks:
+  - id: boots
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: shot
+    result: pass
+    evidence:
+      - "evidence/play.png"
+  - id: outlines
+    result: pass
+    evidence:
+      - "evidence/figures.png"
+  - id: brief-words
+    result: pass
+    why: "missed; 2D: bản này dựng 2.5D, không phải 2D phẳng; Isometric: bản này dựng 2.5D theo đề xuất; isometric HD cần tranh vẽ tay"
+    evidence:
+      - "evidence/brief-words.tsv"
+  - id: emoji
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: nearest-game
+    result: pass
+    evidence:
+      - "evidence/nearest-game.txt"
+brief_checklist:
+  - id: L1
+    result: pass
+    evidence: "evidence/combat.png"
+    item: "Look: 2.5D tiên cảnh mộng ảo, đảo bay lơ lửng trên biển mây *(guessed)*. Shapes: núi đá dựng đứng, mái cong cổ trang, cây tùng và hoa đào; nhân vật dáng mảnh, áo bay; yêu thú góc cạnh, gai nhọn. Palette: nền mây hồng tím và ngọc bích pastel, bóng lạnh (tím lam), ánh sáng ấm (vàng kim); người chơi trắng–xanh ngọc sáng nhất; yêu thú đỏ tím đậm; skill vàng kim, lam điện, đỏ son. Detail ở skill và nhân vật, nền giữ dải sáng hẹp. Rules: cel-shading 3D, sương mù theo chiều sâu, bloom cho thứ phát sáng. Signature: linh khí, đốm sáng trôi lơ lửng khắp map, xoáy về người chơi khi hạ yêu thú hoặc đột phá. Every figure drawn, no emoji, no plain circles."
+  - id: L2
+    result: pass
+    evidence: "evidence/play.png"
+    item: "References: motip game võ lâm online (thị trấn đông người, nhiệm vụ NPC, thanh skill có hồi chiêu); anime watercolour cel cho nhân vật và VFX *(guessed)*."
+  - id: L3
+    result: pass
+    evidence: "evidence/combat.png"
+    item: "View: 2.5D *(provisional)* · Camera: thế giới 3D, camera cố định nghiêng khoảng 50° bám theo nhân vật, cuộn chuột để zoom."
+  - id: F1
+    result: pass
+    evidence: "index.html:286"
+    item: "Thanh Vân Trấn + 2 vùng dã ngoại (rừng hoa đào, núi đá lơ lửng) + đỉnh Vân Phong, nối theo cốt truyện"
+  - id: F2
+    result: pass
+    evidence: "index.html:372"
+    item: "Chuỗi 5 nhiệm vụ cốt truyện từ NPC (trảm yêu, thu thập, đưa tin), có dấu trên bản đồ và bảng theo dõi nhiệm vụ"
+  - id: F3
+    result: pass
+    evidence: "index.html:690"
+    item: "Cảnh giới: Luyện Khí tầng 1–9 rồi đột phá Trúc Cơ (cảnh đột phá với lôi quang và linh khí xoáy), mỗi mốc mở thêm pháp thuật"
+  - id: F4
+    result: pass
+    evidence: "index.html:352"
+    item: "Cơ duyên: 5–6 cơ duyên ẩn, mỗi nhân vật mới được rải ngẫu nhiên 3 cái theo hạt giống riêng, mỗi cái cho một pháp thuật hoặc thiên phú độc nhất"
+  - id: F5
+    result: pass
+    evidence: "index.html:587"
+    item: "4 pháp thuật có VFX riêng (kiếm khí, lôi pháp, hỏa liên, pháp trận hộ thân) trên thanh hotbar có hồi chiêu"
+  - id: F6
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "3 loại yêu thú, mỗi loại tấn công khác nhau (yêu hồ lao cắn, thạch quái đập đất diện rộng, độc phong bắn độc từ xa), cộng boss Yêu Vương có đòn riêng"
+  - id: F7
+    result: pass
+    evidence: "index.html:889"
+    item: "Tu sĩ bot đi lại, đánh quái, chat trong kênh, ghi rõ là bot (thin stand-in)"
+  - id: F8
+    result: pass
+    evidence: "index.html:460"
+    item: "Lưu nhân vật trong trình duyệt sau mỗi nhiệm vụ"
+  - id: S1
+    result: pass
+    evidence: "index.html:372"
+    item: "cốt truyện nhiệm vụ · in the slice"
+  - id: S2
+    result: pass
+    evidence: "index.html:352"
+    item: "cơ duyên từng người · in the slice"
+  - id: S3
+    result: pass
+    evidence: "index.html:690"
+    item: "mạnh lên dần (cảnh giới, tu vi) · in the slice *(guessed)*"
+  - id: S4
+    result: pass
+    evidence: "evidence/play.png"
+    item: "thế giới võ lâm đông người · thin stand-in *(guessed)*"
+  - id: M1
+    result: pass
+    evidence: "evidence/play.png"
+    item: "Bạn đứng trên trận nhãn phát sáng ở Thanh Vân Trấn, giữa linh khí lơ lửng; vài tu sĩ bot đi lại và rao trong kênh chat."
+  - id: M2
+    result: pass
+    evidence: "evidence/play.png"
+    item: "Lão chưởng quỹ có dấu \"!\" vàng: bấm E để nhận nhiệm vụ đầu tiên, dọn yêu hồ ngoài cổng trấn."
+  - id: M3
+    result: pass
+    evidence: "evidence/combat.png"
+    item: "Ra bãi cỏ hoa đào, Space chém kiếm khí, bấm 1 tung Thanh Phong Kiếm, một vệt kiếm quang xé qua cả bầy."
+  - id: M4
+    result: pass
+    evidence: "index.html:1079"
+    item: "Yêu thú tan thành linh khí xoáy về người bạn, thanh tu vi đầy lên, và bạn lên Luyện Khí tầng 2 trong một vầng sáng."
+  - id: M5
+    result: pass
+    evidence: "evidence/combat.png"
+    item: "Trên đường về, một đốm sáng lạ lấp lánh dưới gốc cây: cơ duyên đầu tiên."
+  - id: C1
+    result: pass
+    evidence: "index.html:342"
+    item: "Trận chiến thật sự đầu tiên ở khoảng phút 2–3: một bầy yêu hồ cùng một thạch quái *(provisional)*."
+  - id: C2
+    result: pass
+    evidence: "index.html:559"
+    item: "Chết thì về trận nhãn, giữ nguyên tu vi và đồ, chỉ mất đan dược đã dùng *(provisional)*."
+  - id: C3
+    result: pass
+    evidence: "index.html:420"
+    item: "Vùng càng cao yêu thú càng mạnh và đi bầy lớn hơn; muốn lên đỉnh núi phải đột phá Trúc Cơ, hoặc có cơ duyên tốt cộng kỹ năng."
+measures:
+  - id: step-time
+    value: 2.100
+    unit: ms
+    by: browser
+    detail: "mean 0.056 ms, slowest 2.100 ms, 224 steps"

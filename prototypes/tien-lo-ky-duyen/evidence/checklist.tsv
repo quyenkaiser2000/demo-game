@@ -1,0 +1,23 @@
+L1	pass	evidence/combat.png	đảo bay trên biển mây, hoa đào, tùng, mái cong, cel-shading viền đậm, linh khí trôi; bloom làm bằng glow sprite cộng sáng (index.html:1122)
+L2	pass	evidence/play.png	thị trấn có NPC dấu !, thanh skill có hồi chiêu, tu sĩ bot và kênh thế giới
+L3	pass	evidence/combat.png	thế giới 3D, camera cố định nghiêng 47 độ bám nhân vật; cuộn chuột zoom (index.html:118)
+F1	pass	index.html:286	4 đảo nối bằng 3 cầu; cầu lên Vân Phong bị phong ấn tới nhiệm vụ 5 (index.html:951)
+F2	pass	index.html:372	5 nhiệm vụ trảm, hái, đưa thư, trảm, boss; mũi tên mục tiêu và bảng theo dõi (index.html:969, evidence/play.png)
+F3	pass	index.html:690	Luyện Khí 1-9, lôi kiếp 3 tia sét với linh khí xoáy rồi cột sáng Trúc Cơ; mở skill ở tầng 3, 6 và Trúc Cơ
+F4	pass	index.html:352	6 cơ duyên, mệnh số rải 3 cái vào 6 vị trí (vị trí đầu luôn có), mỗi cái một thưởng riêng; evidence/combat.png có hồ ly bị thương
+F5	pass	index.html:587	Thanh Phong Kiếm, Chưởng Tâm Lôi (597), Hỏa Liên (611), Kim Quang Hộ Thể Trận (619), mỗi cái VFX riêng; hotbar có vòng hồi chiêu
+F6	pass	evidence/figures.png	yêu hồ lao cắn có vệt đỏ, thạch quái đập đất có vòng đỏ (776), độc phong bắn độc (791), boss vồ, lao, vòng máu có khe, tru gọi bầy (809)
+F7	pass	index.html:889	6 tu sĩ [bot] đi lại, 2 đánh yêu hồ ở bìa rừng tây, chat định kỳ; evidence/play.png có nhãn [bot]
+F8	pass	index.html:460	lưu localStorage sau mỗi nhiệm vụ, cơ duyên, đột phá, trận nhãn; màn tiêu đề có Tiếp tục
+S1	pass	index.html:372	chuỗi nhiệm vụ dẫn từ trấn qua rừng, núi tới Yêu Vương
+S2	pass	index.html:352	cơ duyên theo mệnh số riêng của từng nhân vật
+S3	pass	index.html:690	tu vi, tầng, đột phá Trúc Cơ, chỉ số tăng theo cảnh giới
+S4	pass	evidence/play.png	tu sĩ bot ghi rõ [bot], kênh thế giới, chưa có máy chủ
+M1	pass	evidence/play.png	khởi đầu cạnh trận nhãn Thanh Vân, bot đi lại, kênh chat có tin
+M2	pass	evidence/play.png	Trần chưởng quỹ có dấu ! vàng, gợi ý bấm E, nhiệm vụ trảm yêu hồ
+M3	pass	evidence/combat.png	Space chém và phím 1 phóng kiếm xuyên bầy trong rừng hoa đào (index.html:587)
+M4	pass	index.html:1079	yêu thú tan thành linh khí bay về người chơi; lên tầng 2 có vòng sáng (1456); run trước đạt Luyện Khí tầng 2
+M5	pass	evidence/combat.png	đốm sáng cơ duyên ở vị trí 0 cạnh lối vào rừng (index.html:351)
+C1	pass	index.html:342	trại F4 sâu trong rừng: thạch quái cùng 3 yêu hồ; thời điểm chính xác chưa đo, chỉ theo bố cục
+C2	pass	index.html:559	hồi sinh tại trận nhãn gần nhất, giữ tu vi; đan dược đã dùng không hoàn lại
+C3	pass	index.html:420	Phù Thạch Sơn x2.2 máu, x1.7 sát thương; boss mạnh, đạt được khi chưa Trúc Cơ nếu chơi giỏi

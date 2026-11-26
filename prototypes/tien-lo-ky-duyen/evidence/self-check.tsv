@@ -1,0 +1,80 @@
+time	2026-11-26 15:30:39
+keep	lines	0	pinned	0
+briefword	2.5D	shown	evidence/play.png
+briefword	2D	unlisted
+briefword	Isometric	unlisted
+checklist	L1	unlisted	-	Look: 2.5D tiên cảnh mộng ảo, đảo bay lơ lửng trên biển mây *(guessed)*. Shapes: núi đá dựng đứng, mái cong cổ trang, cây tùng và hoa đào; nhân vật dáng mảnh, áo bay; yêu thú góc cạnh, gai nhọn. Palette: nền mây hồng tím và ngọc bích pastel, bóng lạnh (tím lam), ánh sáng ấm (vàng kim); người chơi trắng–xanh ngọc sáng nhất; yêu thú đỏ tím đậm; skill vàng kim, lam điện, đỏ son. Detail ở skill và nhân vật, nền giữ dải sáng hẹp. Rules: cel-shading 3D, sương mù theo chiều sâu, bloom cho thứ phát sáng. Signature: linh khí, đốm sáng trôi lơ lửng khắp map, xoáy về người chơi khi hạ yêu thú hoặc đột phá. Every figure drawn, no emoji, no plain circles.	
+checklist	L2	unlisted	-	References: motip game võ lâm online (thị trấn đông người, nhiệm vụ NPC, thanh skill có hồi chiêu); anime watercolour cel cho nhân vật và VFX *(guessed)*.	
+checklist	L3	unlisted	-	View: 2.5D *(provisional)* · Camera: thế giới 3D, camera cố định nghiêng khoảng 50° bám theo nhân vật, cuộn chuột để zoom.	
+checklist	F1	unlisted	-	Thanh Vân Trấn + 2 vùng dã ngoại (rừng hoa đào, núi đá lơ lửng) + đỉnh Vân Phong, nối theo cốt truyện	
+checklist	F2	unlisted	-	Chuỗi 5 nhiệm vụ cốt truyện từ NPC (trảm yêu, thu thập, đưa tin), có dấu trên bản đồ và bảng theo dõi nhiệm vụ	
+checklist	F3	unlisted	-	Cảnh giới: Luyện Khí tầng 1–9 rồi đột phá Trúc Cơ (cảnh đột phá với lôi quang và linh khí xoáy), mỗi mốc mở thêm pháp thuật	
+checklist	F4	unlisted	-	Cơ duyên: 5–6 cơ duyên ẩn, mỗi nhân vật mới được rải ngẫu nhiên 3 cái theo hạt giống riêng, mỗi cái cho một pháp thuật hoặc thiên phú độc nhất	
+checklist	F5	unlisted	-	4 pháp thuật có VFX riêng (kiếm khí, lôi pháp, hỏa liên, pháp trận hộ thân) trên thanh hotbar có hồi chiêu	
+checklist	F6	unlisted	-	3 loại yêu thú, mỗi loại tấn công khác nhau (yêu hồ lao cắn, thạch quái đập đất diện rộng, độc phong bắn độc từ xa), cộng boss Yêu Vương có đòn riêng	
+checklist	F7	unlisted	-	Tu sĩ bot đi lại, đánh quái, chat trong kênh, ghi rõ là bot (thin stand-in)	
+checklist	F8	unlisted	-	Lưu nhân vật trong trình duyệt sau mỗi nhiệm vụ	
+checklist	S1	unlisted	-	cốt truyện nhiệm vụ · in the slice	
+checklist	S2	unlisted	-	cơ duyên từng người · in the slice	
+checklist	S3	unlisted	-	mạnh lên dần (cảnh giới, tu vi) · in the slice *(guessed)*	
+checklist	S4	unlisted	-	thế giới võ lâm đông người · thin stand-in *(guessed)*	
+checklist	M1	unlisted	-	Bạn đứng trên trận nhãn phát sáng ở Thanh Vân Trấn, giữa linh khí lơ lửng; vài tu sĩ bot đi lại và rao trong kênh chat.	
+checklist	M2	unlisted	-	Lão chưởng quỹ có dấu "!" vàng: bấm E để nhận nhiệm vụ đầu tiên, dọn yêu hồ ngoài cổng trấn.	
+checklist	M3	unlisted	-	Ra bãi cỏ hoa đào, Space chém kiếm khí, bấm 1 tung Thanh Phong Kiếm, một vệt kiếm quang xé qua cả bầy.	
+checklist	M4	unlisted	-	Yêu thú tan thành linh khí xoáy về người bạn, thanh tu vi đầy lên, và bạn lên Luyện Khí tầng 2 trong một vầng sáng.	
+checklist	M5	unlisted	-	Trên đường về, một đốm sáng lạ lấp lánh dưới gốc cây: cơ duyên đầu tiên.	
+checklist	C1	unlisted	-	Trận chiến thật sự đầu tiên ở khoảng phút 2–3: một bầy yêu hồ cùng một thạch quái *(provisional)*.	
+checklist	C2	unlisted	-	Chết thì về trận nhãn, giữ nguyên tu vi và đồ, chỉ mất đan dược đã dùng *(provisional)*.	
+checklist	C3	unlisted	-	Vùng càng cao yêu thú càng mạnh và đi bầy lớn hơn; muốn lên đỉnh núi phải đột phá Trúc Cơ, hoặc có cơ duyên tốt cộng kỹ năng.	
+webgl	ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)
+browser	HeadlessChrome/158.0.0.0
+console	play	2589	[.WebGL-0x13c00b34200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+scene	play	0	title
+scene	play	1	play
+digits	log	19px Georgia, "Times New Roman", serif	proportional	3.498
+digits	log	bold 19px Georgia, "Times New Roman", serif	proportional	4.017
+digits	log	14px Georgia, "Times New Roman", serif	proportional	2.577
+digits	log	13px Georgia, "Times New Roman", serif	proportional	2.393
+digits	log	bold 13px Georgia, "Times New Roman", serif	proportional	2.749
+digits	log	bold 14px Georgia, "Times New Roman", serif	proportional	2.96
+digits	log	bold 18px Georgia, "Times New Roman", serif	proportional	3.806
+measure	step-time	play	0.056	2.100	224
+lane	play	stop	3.7	1165
+console	play	0	[.WebGL-0x13c00b34200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	play	0	[.WebGL-0x13c00b34200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+uncaught	play	0
+text	play	canvas	871,529,978,543	19.1	15.24	inside	Trần chưởng quỹ
+text	play	canvas	921,499,928,523	46.4	12.63	inside	!
+text	play	canvas	122,263,203,279	19.1	15.16	inside	Liễu dược sư
+text	play	canvas	74,110,170,123	17.7	14.69	inside	Lam Phong [bot]
+text	play	canvas	1524,851,1644,865	17.7	-	outside	Mộ Dung Tuyết [bot]
+text	play	canvas	602,-60,728,-47	17.7	-	outside	Hắc Kiếm Khách [bot]
+text	play	canvas	206,512,309,524	17.7	14.69	inside	Đào Yêu Yêu [bot]
+text	play	canvas	29,23,190,43	25.9	14.58	inside	Luyện Khí tầng 1
+text	play	canvas	237,26,300,40	19.1	11.73	inside	Mệnh số 1
+text	play	canvas	137,52,191,64	17.7	7.31	inside	100 / 100
+text	play	canvas	131,89,196,101	17.7	15.15	inside	Tu vi 0 / 18
+text	play	canvas	1136,161,1230,172	17.7	16.55	inside	Thanh Vân Trấn
+text	play	canvas	1101,193,1254,212	21.8	14.57	inside	Yêu hồ quấy nhiễu
+text	play	canvas	1074,220,1253,235	19.1	15.33	inside	Gặp Trần chưởng quỹ (dấu !)
+text	play	canvas	1169,267,1253,281	19.1	16.43	inside	Cơ duyên 0/3
+text	play	canvas	452,687,491,699	17.7	15.32	inside	Space
+text	play	canvas	529,668,553,681	24.6	17.95	inside	1.5
+text	play	canvas	519,690,524,697	17.7	15.32	inside	1
+text	play	canvas	585,690,592,697	17.7	15.32	inside	2
+text	play	canvas	587,668,626,681	17.7	15.01	inside	Tầng 3
+text	play	canvas	650,690,657,699	17.7	15.32	inside	3
+text	play	canvas	653,668,692,681	17.7	14.39	inside	Tầng 6
+text	play	canvas	716,690,724,699	17.7	15.32	inside	4
+text	play	canvas	716,669,763,679	17.7	14.84	inside	Trúc Cơ
+text	play	canvas	782,687,792,699	17.7	15.32	inside	Q
+text	play	canvas	819,689,826,699	19.1	18.35	inside	3
+text	play	canvas	481,611,798,627	20.5	16.32	inside	Tới gần Trần chưởng quỹ (dấu ! vàng) và bấm E
+text	play	canvas	26,577,117,590	17.7	14.58	inside	Kênh thế giới
+text	play	canvas	27,599,88,612	17.7	12.16	inside	[Hệ thống] 
+text	play	canvas	93,600,312,612	17.7	15.82	inside	Chào mừng tán tu tới Thanh Vân Đảo!
+text	play	canvas	27,621,126,633	17.7	11.50	inside	Lam Phong [bot]: 
+text	play	canvas	131,620,362,633	17.7	15.82	inside	Hôm nay linh khí Đào Hoa Lâm dồi dà…
+screen	play	drawn
+shot	play	prototypes/tien-lo-ky-duyen/evidence/play.png
+responds	changed	34
