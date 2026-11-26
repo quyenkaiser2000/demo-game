@@ -8,8 +8,8 @@ window.CONFIG = {
   volume: { value: 0.5, min: 0, max: 1, step: 0.05 },
 
   // ---- Camera ----
-  cam_pitch: { value: 47, min: 30, max: 75, step: 1 },     // degrees above the horizon
-  cam_dist: { value: 18, min: 10, max: 40, step: 1 },      // units from the hero (wheel zooms)
+  cam_pitch: { value: 40, min: 30, max: 75, step: 1 },     // degrees above the horizon
+  cam_dist: { value: 15, min: 10, max: 40, step: 1 },      // units from the hero (wheel zooms)
   cam_dist_min: { value: 11, min: 8, max: 30, step: 1 },
   cam_dist_max: { value: 36, min: 20, max: 60, step: 1 },
 

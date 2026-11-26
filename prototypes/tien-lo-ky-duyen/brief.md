@@ -17,8 +17,10 @@ Answers: "Về hươngs thì tôi muốn nó là 1 game theo motip võ lâm. M�
 
 **Intent:** payoff builds (you said: "mạnh lên dần")
 
+After play: "Về logic hoạt động thì ổn rồi. bây giờ là bước về đồ hoạ hình ảnh đó. Hiênj tại nhìn nhưu đồ chơi vậy."
+
 ## Look and references
-- Look: 2.5D tiên cảnh mộng ảo, đảo bay lơ lửng trên biển mây *(guessed)*. Shapes: núi đá dựng đứng, mái cong cổ trang, cây tùng và hoa đào; nhân vật dáng mảnh, áo bay; yêu thú góc cạnh, gai nhọn. Palette: nền mây hồng tím và ngọc bích pastel, bóng lạnh (tím lam), ánh sáng ấm (vàng kim); người chơi trắng–xanh ngọc sáng nhất; yêu thú đỏ tím đậm; skill vàng kim, lam điện, đỏ son. Detail ở skill và nhân vật, nền giữ dải sáng hẹp. Rules: cel-shading 3D, sương mù theo chiều sâu, bloom cho thứ phát sáng. Signature: linh khí, đốm sáng trôi lơ lửng khắp map, xoáy về người chơi khi hạ yêu thú hoặc đột phá. Every figure drawn, no emoji, no plain circles.
+- Look: 2.5D tiên cảnh mộng ảo, đảo bay lơ lửng trên biển mây *(guessed)*. Shapes: núi đá dựng đứng, mái cong cổ trang, cây tùng và hoa đào; nhân vật dáng mảnh, áo bay; yêu thú góc cạnh, gai nhọn. Palette: nền mây hồng tím và ngọc bích pastel, bóng lạnh (tím lam), ánh sáng ấm (vàng kim); người chơi trắng–xanh ngọc sáng nhất; yêu thú đỏ tím đậm; skill vàng kim, lam điện, đỏ son. Detail ở skill và nhân vật, nền giữ dải sáng hẹp. Rules: ánh sáng mềm kiểu tranh vẽ (vật liệu có ánh viền ấm, đổ bóng mềm theo mặt trời xiên), render HDR có bloom thật và chỉnh màu điện ảnh, sương mù theo chiều sâu; cỏ lay theo gió, tán hoa đào đung đưa, mái chùa cong vểnh, nhân vật mặc hán phục tay áo rộng. Signature: linh khí, đốm sáng trôi lơ lửng khắp map, xoáy về người chơi khi hạ yêu thú hoặc đột phá. Every figure drawn, no emoji, no plain circles.
 - References: motip game võ lâm online (thị trấn đông người, nhiệm vụ NPC, thanh skill có hồi chiêu); anime watercolour cel cho nhân vật và VFX *(guessed)*.
 - View: 2.5D *(provisional)* · Camera: thế giới 3D, camera cố định nghiêng khoảng 50° bám theo nhân vật, cuộn chuột để zoom.
 
@@ -56,9 +58,10 @@ Trận chiến thật sự đầu tiên ở khoảng phút 2–3: một bầy y�
 - thế giới võ lâm đông người · thin stand-in *(guessed)*
 
 ## Keep
--
+- logic hoạt động ổn rồi *(you said)*
 
 ## Avoid
+- nhìn như đồ chơi *(you said)*
 - Tên, nhân vật, art và UI của các game võ lâm có thật: chỉ lấy motip, không sao chép
 
 ## Out of scope
