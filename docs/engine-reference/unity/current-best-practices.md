@@ -373,3 +373,17 @@ Debug.Log($"Player {playerName} scored {score} points");
 - https://docs.unity3d.com/6000.0/Documentation/Manual/BestPracticeGuides.html
 - https://docs.unity3d.com/Packages/com.unity.entities@1.3/manual/index.html
 - https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/index.html
+
+## 6.3 → 6.6
+
+Last verified: 2026-11-26. Source for every line: https://discussions.unity.com/t/unity-6-6-is-now-available/1735357.
+
+- **Statics and Play Mode:** new projects enter Play Mode with "reload scene only": write systems so static state is reset explicitly, never by relying on a domain reload.
+- **Serialization:** Unity 6.6 "natively serializes Dictionary fields" marked `[SerializeField]`; a serialization rules analyzer validates key and value types.
+- **VFX:** VFX Graph can create a Shader Graph from an output block; particle templates added for Shuriken.
+- **URP:** reading depth from GPU memory on supported APIs; Shader Build Settings adds a DXC option for DX12 and dynamic-branch conversion to reduce variants.
+- **UI Toolkit:** `backdrop-filter`, `drop-shadow`, a UI Shader Graph vertex stage, and `VisualElement.AddMeshModifier`.
+- **uGUI:** a SafeArea component, max layout sizes, a Clamped Content Size Fitter mode.
+- **Content:** Content Directories for local content loading; the Addressables API is kept and "AssetBundles aren't going anywhere."
+- **Web:** "WebGL 2 remains the default graphics API"; WebGPU is opt-in.
+- NOT SOURCEABLE — Input System and ECS guidance for 6.4–6.6: not mentioned in the announcement, and the manual pages returned HTTP 403.

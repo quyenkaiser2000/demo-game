@@ -154,3 +154,11 @@ rootVisualElement.Q<Label>("score-label").text = "Score: 100";
 **Sources:**
 - https://docs.unity3d.com/6000.0/Documentation/Manual/deprecated-features.html
 - https://docs.unity3d.com/Packages/com.unity.inputsystem@1.11/manual/Migration.html
+
+## 6.3 → 6.6
+
+Last verified: 2026-11-26. Source: https://discussions.unity.com/t/unity-6-6-is-now-available/1735357.
+
+- The 6.6 announcement lists no removed APIs and no deprecated APIs with replacements.
+- Shader Graph can now mark subgraphs as deprecated (a tooling feature, not an API deprecation).
+- NOT SOURCEABLE — 6.4 and 6.5 deprecations with their replacements: Unity's manual pages returned HTTP 403. See `VERSION.md` ("Newer Releases After the Pin") for the themes verified 2026-10-17 (`InstanceID` → `EntityId`; Built-In Render Pipeline deprecated in 6.5; URP Compatibility Mode removed in 6.4).

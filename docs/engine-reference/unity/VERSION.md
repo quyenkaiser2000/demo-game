@@ -2,12 +2,12 @@
 
 | Field | Value |
 |-------|-------|
-| **Engine Version** | Unity 6.3 LTS |
-| **Installed at pin time** | NOT DETERMINED — `/setup-engine` §3 probes the installed editor and records the result here. |
+| **Engine Version** | Unity 6.6 (6000.6.10f1) — a Supported Update release, newer than the 6.3 LTS this directory was first written for |
+| **Installed at pin time** | 6000.6.10f1 — matches the pin (probed 2026-11-26: `/Volumes/OS/Unity/Hub/Editor/6000.6.10f1/Unity.app/Contents/MacOS/Unity -version`) |
 | **Release Date** | December 2025 |
 | **Latest editor on the pinned line** | 6000.3.26f1 (Oct 8, 2026) |
-| **Project Pinned** | 2026-02-13 |
-| **Last Docs Verified** | 2026-10-17 (release timeline, newer releases, latest 6.3 LTS editor); 2026-02-13 (rest of directory) |
+| **Project Pinned** | 2026-11-26 (re-pinned from 6.3 LTS to the installed 6.6; was 2026-02-13) |
+| **Last Docs Verified** | 2026-11-26 (6.6 forum announcement only — Unity's docs.unity.com pages returned HTTP 403 to automated fetches); 2026-10-17 (release timeline, newer releases, latest 6.3 LTS editor); 2026-02-13 (rest of directory) |
 | **LLM Knowledge Cutoff** | May 2025 |
 
 ## Knowledge Gap Warning
@@ -37,8 +37,10 @@ version-qualified claim** — `NOT DETERMINED` means the gap is unknown, not abs
 
 ## Newer Releases After the Pin (6.4 to 6.7)
 
-**The pin does not change: it stays Unity 6.3 LTS, the newest LTS.** These are
-Supported Update releases that shipped after it. Nothing else in this directory
+**Re-pinned 2026-11-26 to 6.6 (6000.6.10f1), the editor installed on this machine.** These are
+Supported Update releases that shipped after 6.3 LTS; the "6.3 → 6.6" sections of
+`breaking-changes.md`, `deprecated-apis.md` and `current-best-practices.md` hold what
+could be sourced for them. Nothing else in this directory
 covers their APIs, so treat any 6.4+ API as unconfirmed until checked against
 Unity's docs for that release. 6.0 LTS support ended in October 2026.
 

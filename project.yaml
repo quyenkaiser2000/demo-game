@@ -25,3 +25,36 @@ framework:
 # here. `/project-settings --local <key>=<value>` writes there; `/project-settings <key>=<value>`
 # edits this file. See `.claude/docs/config-resolution.md` for the full
 # precedence order.
+
+engine:
+  name: "Unity"
+  version: "6000.6.10f1"
+  language: "C#"
+  rendering: "URP"
+  physics: "PhysX"
+  path: "/Volumes/OS/Unity/Hub/Editor/6000.6.10f1/Unity.app/Contents/MacOS/Unity"
+
+specialists:
+  code: "unity-specialist"
+  shader: "unity-shader-specialist"
+  ui: "unity-ui-specialist"
+  additional: ["unity-dots-specialist", "unity-addressables-specialist"]
+
+naming:
+  classes: PascalCase
+  variables: camelCase
+  constants: SCREAMING_SNAKE   # UNVERIFIED — not sourceable from
+                               # docs/engine-reference/unity/; confirm before relying on it
+  signals: PascalCase On<Event>
+  files: PascalCase
+  scenes: PascalCase
+
+commands:
+  # build: Windows 64-bit (the default target). A macOS player build needs its own
+  # -build<PLATFORM>Player flag: confirm it against Unity's command-line docs, then
+  # add it via /project-settings.
+  build: '"/Volumes/OS/Unity/Hub/Editor/6000.6.10f1/Unity.app/Contents/MacOS/Unity" -batchmode -quit -projectPath . -buildWindows64Player Builds/Win64/TienLoKyDuyen.exe'
+  test: '"/Volumes/OS/Unity/Hub/Editor/6000.6.10f1/Unity.app/Contents/MacOS/Unity" -batchmode -runTests -projectPath . -testPlatform EditMode -testResults test-results/editmode.xml'
+  # TODO: run — the Windows .exe cannot launch on this macOS machine. Set it via
+  # /project-settings to the macOS player build once one exists.
+  smoke: '"/Volumes/OS/Unity/Hub/Editor/6000.6.10f1/Unity.app/Contents/MacOS/Unity" -batchmode -quit -projectPath . -logFile -'

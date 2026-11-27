@@ -152,3 +152,14 @@ When upgrading from 2022 LTS to Unity 6.3 LTS:
 **Sources:**
 - https://docs.unity3d.com/6000.0/Documentation/Manual/upgrade-guides.html
 - https://docs.unity3d.com/Packages/com.unity.entities@1.3/manual/upgrade-guide.html
+
+## 6.3 → 6.6
+
+Last verified: 2026-11-26. Source for every line: the Unity 6.6 announcement,
+https://discussions.unity.com/t/unity-6-6-is-now-available/1735357 (a Unity forum post, not the manual).
+
+- **Play Mode no longer reloads the domain by default for new projects.** "the default setting for entering playmode is now reload scene only for all new projects. This means code will not be reloaded, and state, such as static variables, is not reset when entering playmode." Code that relies on static fields being reset on entering Play Mode must reset them itself (e.g. `[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]`, an inference from the quoted behaviour, not stated in the post). The post says traditional domain reloads "will go away entirely" in Unity 7.
+- **Light baking:** the Unity Compute Light Baker replaces the previous baking path; lighting settings "may require minor changes".
+- **Hierarchy window:** the Editor uses the new Hierarchy window by default; the legacy one can still be enabled.
+- **Reported upgrade issue (forum user, not official):** "DefaultRenderer is missing RendererFeatures" after upgrading; some uGUI layouts not resizing correctly.
+- NOT SOURCEABLE — breaking changes for 6.4 and 6.5, and the official 6.6 upgrade guide (https://docs.unity3d.com/6000.6/Documentation/Manual/UpgradeGuideUnity66.html): the pages returned HTTP 403. The 6.4/6.5 themes recorded in `VERSION.md` (URP Compatibility Mode removed in favour of Render Graph; `EntityId` replacing `InstanceID`; Built-In Render Pipeline deprecated) were verified 2026-10-17, not this run.
