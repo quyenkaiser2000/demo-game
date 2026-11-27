@@ -257,31 +257,195 @@ Khi một quyết định hình ảnh còn mơ hồ, hỏi: *"Thứ này có ph�
 
 ## 5. Character Design Direction
 
-[To be designed] — the player character's visual archetype, how players tell
-enemies, NPCs and allies apart at a glance, expression and pose style, and how
-much detail survives at game camera distance (LOD philosophy).
+### Nhân vật chính (tán tu)
+- Phong cách tả thực nhẹ, tỉ lệ đầu 1/7 (theo Mục 1), hán phục thanh mảnh.
+- Trang phục: áo trắng ngà viền ngọc bích (`#6E9F8E`), tay áo rộng bay theo gió, dải lụa teal bay theo sau, kiếm chéo sau lưng, mão ngọc nhỏ trên búi tóc.
+- Tư thế: đứng thẳng, trọng tâm thấp khi ra chiêu; không tạo dáng phô trương.
+- Biểu cảm: kiềm chế, ánh mắt tập trung. Ở camera 40° mặt chỉ còn vài pixel, nên **không dựa vào biểu cảm mặt**, mà dựa vào dáng và dải lụa.
+- Dải lụa teal là dấu hiệu nhận diện duy nhất của riêng nhân vật chính (theo Mục 3). **Không NPC hay bot nào được có vật bay theo sau liên tục.**
+
+### Phân biệt nhanh khi nhìn từ xa
+
+| Nhóm | Cách nhận ra ngay | Quy tắc |
+|---|---|---|
+| Nhân vật chính | dải lụa teal S + kiếm chéo | sáng nhất trong nhóm người |
+| NPC giao nhiệm vụ | đứng yên, áo loe hình chuông, dấu `!` `?` | luôn đứng ở chỗ cố định, màu trầm hơn nhân vật chính một bậc |
+| Tu sĩ bot | tỉ lệ như nhân vật chính, không có dải lụa, màu môn phái riêng, nhãn `[bot]` | không dùng trắng ngà (dành cho nhân vật chính), không dùng teal |
+| Yêu thú thường | gai, góc cạnh, tối ở lõi, rực ở viền (theo Mục 4) | không bao giờ dùng đường cong mềm |
+| Boss | khối nêm lớn, bờm gai tỏa tia | ngoại lệ duy nhất về kích thước |
+
+### Mức độ chi tiết theo khoảng cách camera
+- **Gần (camera zoom vào, ảnh chân dung, hồi sinh):** chất liệu vải, thêu, ngọc, tóc từng lọn.
+- **Chuẩn (camera chơi bình thường):** mảng khối rõ, viền sáng, nếp áo lớn; bỏ chi tiết nhỏ hơn khoảng 2cm ở tỉ lệ thật.
+- **Xa (bot ở rìa màn hình, quái ở xa):** chỉ còn silhouette và một mảng màu nhận diện.
+- Tạo mô hình với **3 mức LOD** cho nhân vật chính và 2 mức cho còn lại (chi tiết ở Mục 8).
 
 ## 6. Environment Design Language
 
-[To be designed] — architectural style and its tie to the world's culture,
-texture philosophy (painted, PBR or stylised, and why), prop density rules per
-area type, and environmental storytelling guidelines.
+### Kiến trúc và văn hóa
+- Tiên hiệp Trung Hoa pha cổ phong Việt: mái cong vểnh, cột sơn son (Chu Sơn `#9A5A48`), tường vôi, song cửa gỗ.
+- Thanh Vân Trấn là nơi có hơi người nhất (đèn lồng, cờ, bậc đá). Càng lên cao, công trình càng ít và càng cổ, rồi chỉ còn tàn tích ở Vân Phong Đỉnh.
+- Công trình luôn đứng trên mặt đảo phẳng, có chân đế bằng đá, không có mái nào "lơ lửng vô cớ".
+
+### Triết lý chất liệu: vẽ tay cách điệu (hand-painted stylized), không PBR thực
+- **Vì sao:** khớp "tranh lụa trong sương" (Mục 1) và chống "nhìn như đồ chơi". Chất liệu hiện qua vân vẽ tay, không qua phản xạ thực. Tránh PBR tả thực vì cần nhiều tài nguyên mà không hợp phong cách.
+- Mỗi bề mặt có **3 lớp**: màu nền, vân (đá, gỗ, ngói, vải), và nhiễu nhẹ để vỡ mảng phẳng.
+- Kim loại và ngọc chỉ dùng cho điểm nhấn nhỏ (mão ngọc, hoa tai cột, đèn).
+
+### Mật độ vật phẩm theo loại khu vực
+
+| Khu vực | Mật độ | Vì sao |
+|---|---|---|
+| Thanh Vân Trấn | dày ở quảng trường, thưa ở lối đi | có hơi người nhưng không che nhân vật |
+| Đào Hoa Lâm | trung bình, tán thấp mềm | mơ màng; chừa khoảng trống cho vùng cảnh báo |
+| Phù Thạch Sơn | thưa, đá lớn góc cạnh | chênh vênh, nhìn xa |
+| Vân Phong Đỉnh | rất thưa | trống để vòng máu của boss đọc rõ |
+
+- **Quy tắc đọc rõ:** vùng đang giao chiến phải có nền **đơn giản hơn** nhân vật và quái (ít vân, ít tương phản). Tương phản mạnh nhất dành cho vùng cảnh báo.
+- **Cây và vật cản** chặn tầm nhìn giữa camera và nhân vật phải **mờ đi**.
+
+### Kể chuyện bằng môi trường (không cần chữ)
+- Gốc cây có tảng đá rêu phong hoặc một điểm sáng lạ: gợi cơ duyên.
+- Pha lê hồng đỏ mọc chi chít, cây khô, đá nứt: yêu khí đã xâm chiếm.
+- Cầu bị phong ấn bằng kết giới rune đỏ: chưa đủ sức qua.
+- Thị trấn có đèn lồng và dấu chân người; đỉnh núi không có dấu hiệu sự sống nào ngoài yêu khí.
 
 ## 7. UI/HUD Visual Direction
 
-[To be designed] — diegetic versus screen-space HUD, typography (personality,
-weight, size hierarchy, minimum readable size), iconography style, UI animation
-feel, and any art-direction versus readability conflict and how it was decided.
+### Góc nhìn nghệ thuật
+- **Giao diện nằm trên màn hình (screen-space), không đặt vào thế giới.** Game đánh quái thời gian thực: giao diện lồng vào cảnh sẽ khó đọc. Ngoại lệ duy nhất: dấu `!` `?`, tên NPC và thanh máu quái treo trên đầu, vì gắn với vật thể.
+- **Chữ:**
+  - Serif thư pháp (nét bút, sách cổ) **chỉ cho tiêu đề lớn và tên khu vực**.
+  - Lời thoại, tên NPC, chữ số, nhãn và mọi thông tin chiến đấu dùng **sans-serif đậm, gọn**, đủ dấu tiếng Việt.
+  - Bản thử dùng Georgia cho tất cả; font chính thức chọn sau.
+- **Thứ bậc cỡ chữ:** tiêu đề khu vực rất lớn, xuất hiện ngắn; số sát thương cỡ vừa có viền tối; nhãn và chat nhỏ nhất (nhưng không dưới ngưỡng ở góc UX).
+- **Biểu tượng:** nét vẽ dạng tranh mực, tô màu phẳng nhẹ. Mỗi skill có biểu tượng riêng, nhận ra bằng **hình**, không chỉ bằng màu.
+- **Chuyển động giao diện:** chậm và mềm như mực loang. Thanh tu vi đầy thì sáng lên; hồi chiêu quét theo chiều kim đồng hồ. Không rung, không nhấp nháy.
+
+### Góc nhìn trải nghiệm (UX)
+- **Tương tác:** bàn phím và chuột là chính, phím 1–4 tung skill. Thanh skill luôn ở dưới giữa màn hình.
+- **Thông tin quan trọng nhất khi đánh nhau:** máu, hồi chiêu, vùng cảnh báo. Ba thứ này phải nổi bật hơn trang trí.
+- **Ngưỡng dễ đọc:** chữ chính tối thiểu 16px ở độ phân giải 1080p (bản thử hiện có vài nhãn nhỏ hơn mức này, cần sửa khi dựng bản Unity).
+- **Không chỉ dựa vào màu:** dự phòng ở Mục 4.
+- **Không nhấp nháy mạnh:** chớp sáng của lôi kiếp phải có tùy chọn giảm.
+- **Co giãn:** đọc được từ 1280×720 đến 4K; hỗ trợ tăng cỡ chữ.
+
+### Mâu thuẫn đã quyết
+- **Nghệ thuật muốn** serif thư pháp cho tên và lời thoại NPC; **UX thấy** serif nét mảnh cỡ nhỏ trên nền động khó đọc.
+- **Quyết định (người làm game chọn):** serif chỉ cho tiêu đề lớn; mọi thứ còn lại dùng sans-serif.
 
 ## 8. Asset Standards
 
-[To be designed] — file formats, naming convention, texture resolution tiers,
-LOD levels, export settings, and the engine's hard limits (poly budgets per
-asset category, texture memory, material slots). Where an art preference and a
-technical limit disagree, record both and the trade-off chosen.
+### Góc nhìn nghệ thuật (mong muốn)
+- **Định dạng:** mô hình 3D FBX; texture PNG khi làm việc (Unity nén khi nhập); VFX và shader bằng Shader Graph, VFX Graph; file gốc (PSD, Blender) giữ ngoài `Assets/`.
+- **Đặt tên:** `[loại]_[tên]_[biến thể]_[cỡ].[đuôi]`, ví dụ `char_hero_robe_albedo_2k.png`, `env_pagoda_roof_normal_1k.png`, `vfx_lotus_petal_01.png`.
+- **Cấp độ phân giải texture (mong muốn, chưa có ngân sách):**
+
+| Loại | Mong muốn |
+|---|---|
+| Nhân vật chính | 4K |
+| Quái và boss | 2K |
+| Công trình | 2K, vân lặp 1K |
+| Cây, đá, địa hình | 1K–2K, vân lặp |
+| Biểu tượng giao diện | 256–512 |
+| VFX (hạt, vệt) | 256–512, dùng chung atlas |
+
+- **LOD:** nhân vật chính 3 mức, còn lại 2 mức (theo Mục 5). Vật ở xa chỉ còn khối.
+- **Xuất file:** một tài nguyên một file, gốc tọa độ ở chân, 1 đơn vị bằng 1 mét, kèm ảnh tham chiếu.
+
+### Góc nhìn kỹ thuật (giới hạn thật)
+- **Đã chốt trong dự án** (`project.yaml` và `technical-preferences.md`): 60 fps, **16,6 ms mỗi khung hình**, **dưới 2.000 draw call** mỗi khung hình (URP, máy tính để bàn).
+- **Chưa đặt** (không tự bịa số):
+  - Giới hạn bộ nhớ: `[TO BE CONFIGURED]`
+  - Số tam giác tối đa cho từng loại tài nguyên
+  - Bộ nhớ texture tối đa
+  - Số hạt tối đa và độ overdraw của VFX
+  - Số vật liệu trên mỗi mô hình
+- **Có nguồn trong `docs/engine-reference/unity/`:** pipeline đồ họa là URP dùng Render Graph; chế độ tương thích cũ của URP bị gỡ ở 6.4; Built-In Render Pipeline bị đánh dấu lỗi thời từ 6.5. Vì vậy mọi shader và vật liệu phải làm cho URP, không dùng shader Built-In.
+- **Chưa kiểm chứng với tài liệu Unity 6.6** (tài liệu chính thức bị chặn khi tra): cách nén texture khi nhập, giới hạn nhập mô hình, chi tiết VFX Graph.
+- **Đánh đổi cần nhớ:** gộp mô hình giảm draw call nhưng làm khó loại bỏ vật khuất; atlas VFX giảm draw call nhưng tăng overdraw nếu hạt chồng nhiều.
+
+### Mâu thuẫn còn mở
+- **Nghệ thuật muốn** texture nhân vật chính 4K; dự án **chưa có ngân sách bộ nhớ texture**, nên chưa biết 4K có chịu nổi không.
+- **Quyết định (người làm game chọn):** giữ mức mong muốn ở trên, đánh dấu "chưa có ngân sách". Chốt con số thật khi có bản Unity chạy thử trên máy mục tiêu, rồi cập nhật lại Mục 8 và `performance.*` trong `project.yaml`.
 
 ## 9. Reference Direction
 
-[To be designed] — 3–5 references (games, films, art styles or artists). For
-each: the specific element to take from it, and what to avoid so the result
-does not read as a copy.
+Người làm game chưa đưa tham chiếu riêng. Brief chỉ nêu "motip game võ lâm" (thị trấn, quest NPC, thanh skill) và "anime watercolour cel" *(guessed)*. Các tham chiếu dưới đây do art-director đề xuất, người làm game đã duyệt 2026-11-27.
+
+**Nguyên tắc dùng tham chiếu**
+- Mỗi tham chiếu chỉ cho **một kỹ thuật hoặc một luật cụ thể**, không lấy "thẩm mỹ chung".
+- Không dùng nhân vật, tên, logo, UI hay hình ảnh cụ thể của bất kỳ tác phẩm nào.
+- Mục "Tránh" là điều kiện bắt buộc, không kém mục "Lấy".
+- Chi tiết nào về một tác phẩm mà chưa chắc thì ghi **(kiểm chứng)**. Phải kiểm chứng trước khi dẫn ra ngoài.
+
+### 1. Sơn thủy Trung Hoa: thuyết "tam viễn" + lối thanh lục sơn thủy
+*Phục vụ Nguyên tắc 1 (cảnh như tranh lụa trong sương) và Mục 6.*
+- **Lấy:**
+  - Chia chiều sâu theo ba kiểu khoảng cách (cao viễn, bình viễn, thâm viễn). Thuyết này gắn với Quách Hy **(kiểm chứng)**. Dùng làm luật bố cục: mỗi khung hình chọn một kiểu chủ đạo.
+  - Dùng **khoảng trắng của sương** để tách các lớp: biển mây là khoảng trống có chủ ý, không lấp đầy.
+  - Lối "thanh lục" (xanh khoáng và lục ngọc trên nền lụa), gắn với tranh Thiên Lý Giang Sơn Đồ **(kiểm chứng)**. Dùng cho độ bão hòa thấp của Bích Ngọc `#6E9F8E`.
+  - Mỗi lớp tách nhau bằng **value** (độ sáng tối), khớp Nguyên tắc 1.
+- **Tránh:**
+  - Không làm bộ lọc mực đen trắng hay nét cọ mực giả.
+  - Không dùng đen. Bóng vẫn là Tử Ảnh `#5A4A7A`.
+  - Không chép bố cục một bức tranh cụ thể.
+- **Khác biệt của ta:** 3D có camera 40°, sương mang màu hồng lavender, có ánh sáng theo hướng.
+
+### 2. Phi thiên Đôn Hoàng: dải lụa bay và lớp áo
+*Phục vụ nhân vật chính (Mục 3 và Mục 5), đường cong của linh khí.*
+- **Lấy:**
+  - Đường lụa bay hình chữ S kéo dài, tạo chuyển động liên tục và nhận diện ngay từ xa. Các bích họa phi thiên ở Mạc Cao Quật có đặc điểm này **(kiểm chứng)**.
+  - Quy tắc tạo dáng: một đường cong chính duy nhất cho dải lụa và một đường cong phụ cho tay áo.
+  - Hán phục nhiều lớp: lớp trong sáng, lớp ngoài mỏng, viền ngọc bích.
+- **Tránh:**
+  - Không dùng bảng màu đỏ son, đất nung và đỏ nâu của bích họa (đụng Chu Sơn và Huyết Yêu).
+  - Không chép tạo hình thiên nữ, trang sức hay tư thế cụ thể.
+  - Không cho NPC hay bot có vật bay liên tục (Mục 5).
+  - Không dùng làm dáng "bay lơ lửng" mặc định của hero. Hero đứng vững trên đất.
+
+### 3. Hoạt hình hiệu ứng kiểu anime (kỹ thuật vẽ FX, không lấy phim nào)
+*Phục vụ Nguyên tắc 2 (skill) và Mục 4.*
+- **Lấy:**
+  - **Ba nhịp** cho mỗi skill: gom (anticipation), bung (release), tan (dissipation).
+  - Hiệu ứng dựng từ vài **hình lớn** có lõi trắng và viền màu bão hòa. Không dựng từ vô số hạt nhỏ.
+  - Giữ khung (hold) và dừng ngắn lúc trúng đòn để tạo lực.
+  - Các hình chọn từ họ đường cong: dải lụa, xoáy, cánh sen.
+- **Tránh:**
+  - Không rải hạt dày kiểu confetti.
+  - Không phát sáng đều toàn thân hiệu ứng. Sáng phải từ lõi ra.
+  - Không chép hình dạng skill hay tên chiêu của anime nào.
+  - Không dùng viền nét đen cel kín. Ta chỉ lấy **nhịp và cấu trúc**, không lấy kiểu viền.
+- **Khác biệt của ta:** texture vẽ tay, bloom HDR theo ngưỡng Mục 4, màu theo từng skill (Thanh Phong Kiếm, Chưởng Tâm Lôi, Hỏa Liên, Kim Quang Trận).
+
+### 4. Ấn triện và bản khắc gỗ Hán Nôm (UI)
+*Phục vụ Mục 3 (ngữ pháp UI) và Mục 7.*
+- **Lấy:**
+  - Biểu tượng skill theo lối **ấn triện**: hình vuông, nét đậm, khoảng trắng rộng, một hình chính duy nhất mỗi biểu tượng. Đọc ra bằng **hình**, không bằng màu.
+  - Khung vát góc, góc điểm vân mây cuộn nhỏ, viền vàng mảnh, theo bản khắc gỗ và trang sách cổ.
+  - Bố cục thông tin theo cột và hàng rõ ràng như trang sách.
+- **Tránh:**
+  - **Không dùng đỏ cho ấn.** Đỏ dành cho yêu khí và telegraph. Ấn dùng vàng `#C9A24A` hoặc ngà `#F3E9D2` trên nền tím mận `#2E1A2B`.
+  - Không giả texture giấy cũ hay da thú.
+  - Không dùng thư pháp nét mảnh cho chữ nhỏ (Mục 7: serif chỉ cho tiêu đề lớn).
+  - Không chép UI hay icon của game võ lâm nào.
+  - Không có gai và không có vòng tròn đỏ trong UI.
+- **Lưu ý:** ví dụ cụ thể về ấn triện hay bản khắc nào thì cần **(kiểm chứng)** trước khi dẫn.
+
+### 5. Điện ảnh võ hiệp: màu chủ đạo theo từng đoạn (tham chiếu *Hero*, 2002)
+*Phục vụ bảng trạng thái ở Mục 2 và Mục 4.*
+- **Lấy:**
+  - Mỗi đoạn cảm xúc có **một màu chủ đạo**, phần còn lại bị khử bão hòa. Phim dùng cách này theo từng đoạn kể **(kiểm chứng)**.
+  - Dùng cho các khoảnh khắc đỉnh: lôi kiếp (xám tím rồi vàng cực ấm), tử vong (xám lavender), chiến thắng (bình minh vàng).
+  - Chuyển màu là tín hiệu để người chơi biết trạng thái đã đổi.
+- **Tránh:**
+  - Không phủ một màu lên toàn thế giới ở trạng thái thường. Nền khám phá vẫn là pastel nhiều màu theo Mục 4.
+  - Không dùng cùng phân màu cho cùng ý nghĩa như phim.
+  - Không chép cảnh, chiêu thức hay bố cục kiếm đấu của phim.
+- **Khác biệt của ta:** đổi màu chủ yếu qua nhiệt độ màu, tương phản, sương và bloom (theo bảng Mục 2), không đổi cả bảng màu.
+
+### Phạm vi dùng
+- (a) Cảnh sương nhiều lớp: tham chiếu 1 (chính), 5 (màu theo trạng thái).
+- (b) VFX skill: tham chiếu 3 (chính), 2 (đường cong).
+- (c) Nhân vật và trang phục: tham chiếu 2.
+- (d) UI: tham chiếu 4.
