@@ -1484,9 +1484,10 @@ function drawScene(dt, time) {
 const vignette = ctx.createRadialGradient(width*.51,height*.47,height*.45,width*.51,height*.47,width*.62);
 vignette.addColorStop(0,'#263f5900');
 vignette.addColorStop(1,'#23384e52');
-let last = performance.now();
+let last;
 function frame(now) {
-  const dt = Math.min((now-last)/1000,.05);
+  // The first animation timestamp can precede the initial synchronous render.
+  const dt = last === undefined ? 0 : clamp((now-last)/1000,0,.05);
   last = now;
   updateCombat(dt);
   drawScene(dt,now/1000);
